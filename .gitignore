@@ -69,8 +69,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -107,3 +105,4 @@ dist
 src/config/*.json
 public/images/events/*.png
 public/images/ad/*.png
+config.bat
